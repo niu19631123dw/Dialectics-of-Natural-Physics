@@ -25,7 +25,7 @@ all the way to curved spacetime, where time and space cease to be an unchanging 
 - **Mechanics**: Newtonian · Analytical · Hamiltonian
 - **Electromagnetism & Light**: Electrostatics · Magnetostatics · Induction · Maxwell's Equations · Geometrical Optics
 - **Heat & Statistics**: Kinetic Theory · Thermodynamics · Entropy · Classical Statistics
-- **Modern Physics**: Special Relativity · Quantum Mechanics · Quantum Statistics · Gravity & Cosmology
+- **Modern Physics**: Special Relativity · Quantum Mechanics · Gravity & Cosmology
 
 ---
 
