@@ -1,7 +1,7 @@
-# Dialectics of Natural Physics
+# Dialectics of Physics
 
 **A contemporary sequel to Engels' *Dialectics of Nature*.**
-Written in Chinese: 《自然物理学的辩证法》.
+Written in Chinese: 《物理学的辩证法》.
 
 What if physics itself is dialectical?
 
